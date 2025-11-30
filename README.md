@@ -5,7 +5,7 @@
 ![Gemini API](https://img.shields.io/badge/Google-Gemini_Pro-8E75B2?style=for-the-badge&logo=google&logoColor=white)
 ![Aiogram](https://img.shields.io/badge/Aiogram-Async-blue?style=for-the-badge&logo=telegram&logoColor=white)
 
-> **Model Architecture:** Google Gemini 1.5 Pro
+> **Model Architecture:** Google Gemini 2.5 flash
 > **Context Window:** Dynamic Session Handling
 
 ## ⚡ The Mission
